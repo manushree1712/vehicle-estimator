@@ -1,0 +1,5 @@
+vehicle_type,brand,year,km_driven,fuel,transmission,owner,price_inr,record_note
+Car,ExampleMakeA,2020,32000,Petrol,Manual,First owner,600000,SYNTHETIC UI TEST ONLY - NOT A REAL LISTING
+Car,ExampleMakeB,2018,51000,Diesel,Manual,Second owner,450000,SYNTHETIC UI TEST ONLY - NOT A REAL LISTING
+Bike,ExampleMakeC,2021,12000,Petrol,Manual,First owner,85000,SYNTHETIC UI TEST ONLY - NOT A REAL LISTING
+Bike,ExampleMakeD,2019,24000,Petrol,Manual,Second owner,62000,SYNTHETIC UI TEST ONLY - NOT A REAL LISTING
